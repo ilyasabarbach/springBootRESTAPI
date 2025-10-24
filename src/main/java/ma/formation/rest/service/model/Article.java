@@ -1,0 +1,25 @@
+package ma.formation.rest.service.model;
+
+import jakarta.validation.constraints.Min;
+import jakarta.validation.constraints.Size;
+import lombok.AllArgsConstructor;
+import lombok.Builder;
+import lombok.Data;
+import lombok.NoArgsConstructor;
+
+import java.io.Serializable;
+
+@Data
+@NoArgsConstructor
+@AllArgsConstructor
+@Builder
+public class Article implements Serializable {
+    private Long id;
+
+
+    private String description;
+
+    private Double price;
+
+    private Double quantity;
+}
